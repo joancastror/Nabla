@@ -1,0 +1,12 @@
+NABLA S.R.L. - Sitio Web Corporativo
+====================================
+
+Contenido del paquete:
+- index.html : Estructura principal del sitio web.
+- styles.css : Estilos, paleta corporativa (azul marino, gris pizarra, azul eléctrico y ámbar) y diseño responsivo.
+- script.js  : Interactividad (menú móvil, filtro de servicios, calculadora de alcance y formulario de contacto).
+
+Cómo usar:
+1. Descomprime la carpeta Nabla-SRL.
+2. Abre el archivo index.html en cualquier navegador web moderno.
+3. Para publicarlo en internet, sube todos los archivos manteniendo la misma estructura de carpetas a tu servidor o hosting.
